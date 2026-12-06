@@ -1,0 +1,55 @@
+
+step1
+wsl --install -d Ubuntu
+
+step2
+ wsl -d Ubuntu
+ cd ~
+step3
+ cp /mnt/c/Users/Tarun2/Downloads/my_key.pem ~/
+
+step4
+chmod 400 ~/my_key.pem
+
+step5
+ls -l ~/my_key.pem
+
+step6
+ssh -i ~/my_key.pem ubuntu@ec2-13-211-210-29.ap-southeast-2.compute.amazonaws.com
+
+step7
+
+
+(1)sudo apt update
+(2) ls
+(3)clear
+(4) sudo apt install nodejs npm
+(5) sudo npm install -g pm2
+(6) sudo apt install nginx
+
+step8
+reset ubuntu  =>
+
+wsl -u root
+wsl -d Ubuntu -u root
+passwd raju_linux
+
+step9
+sudo ./svc.sh install
+sudo ./svc.sh start
+ls 
+cd _work
+
+for enviroment variable =>
+ 
+ nano .env
+
+
+step10
+sudo apt install nodejs npm -y
+sudo npm install -g pm2
+pm2 -v
+sudo pm2 start server.js --name=backend
+
+
+
